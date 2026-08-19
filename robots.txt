@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://gameone-hk.pages.dev/sitemap.xml
+Sitemap: https://gameone-5d0.pages.dev/sitemap.xml
